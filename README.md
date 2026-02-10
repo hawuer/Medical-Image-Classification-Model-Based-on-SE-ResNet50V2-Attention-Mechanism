@@ -1,9 +1,8 @@
 # Medical-Image-Classification-Model-Based-on-SE-ResNet50V2-Attention-Mechanism
 在数据集MedMNISTv2上进行多标签图像分类实验
 
-一、硬件配置 1.中央处理器 (CPU):
-
-1.Intel Core i9-14900KF
+一、硬件配置 
+1.中央处理器 (CPU):Intel Core i9-14900KF
 
 2.图形处理器 (GPU): NVIDIA GeForce RTX 3060
 
