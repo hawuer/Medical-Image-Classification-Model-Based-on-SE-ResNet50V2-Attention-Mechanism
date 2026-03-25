@@ -1,0 +1,162 @@
+(med_vision) PS E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism> python tools/train_resnet.py
+✅ GPU 显存按需增长已开启
+2026-02-09 22:16:23.346224: I tensorflow/core/platform/cpu_feature_guard.cc:193] This TensorFlow binary is optimized with oneAPI Deep Neural Network Library (oneDNN) to use the
+ following CPU instructions in performance-critical operations:  AVX AVX2                                                                                                       To enable them in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-02-09 22:16:23.779122: I tensorflow/core/common_runtime/gpu/gpu_device.cc:1532] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 9597 MB memory:  -> device
+: 0, name: NVIDIA GeForce RTX 3060, pci bus id: 0000:01:00.0, compute capability: 8.6                                                                                           ✅ 数据集 OrganSMNIST 加载完成:
+   训练集: (13932, 32, 32, 3), 类别数: 11
+🚀 正在启动 ResNet50 基础版本训练...
+Epoch 1/30
+2026-02-09 22:16:30.653759: I tensorflow/stream_executor/cuda/cuda_dnn.cc:384] Loaded cuDNN version 8100
+2026-02-09 22:16:31.341425: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-02-09 22:16:31.341982: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "--version"'
+2026-02-09 22:16:31.342057: W tensorflow/stream_executor/gpu/asm_compiler.cc:80] Couldn't get ptxas version string: INTERNAL: Couldn't invoke ptxas.exe --version
+2026-02-09 22:16:31.351943: E tensorflow/core/platform/windows/subprocess.cc:287] Call to CreateProcess failed. Error code: 2, command: '"ptxas.exe" "C:\Users\Admin\AppData\Loc
+al\Temp\/tempfile-DESKTOP-T7A9ARN-3a30-524-64a64c919862b" "-o" "C:\Users\Admin\AppData\Local\Temp\/tempfile-DESKTOP-T7A9ARN-3a30-524-64a64c919aadb" "-arch=sm_86" "--warn-on-spills"'                                                                                                                                                                           2026-02-09 22:16:31.352255: W tensorflow/stream_executor/gpu/redzone_allocator.cc:314] INTERNAL: Failed to launch ptxas
+Relying on driver to perform ptx compilation.
+Modify $PATH to customize ptxas location.
+This message will be only logged once.
+2026-02-09 22:16:32.925948: I tensorflow/stream_executor/cuda/cuda_blas.cc:1786] TensorFloat-32 will be used for the matrix multiplication. This will only be logged once.
+218/218 [==============================] - ETA: 0s - loss: 0.8346 - acc: 0.7320   
+Epoch 1: val_acc improved from -inf to 0.07667, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet50_
+baseline\best_model.h5                                                                                                                                                          218/218 [==============================] - 21s 61ms/step - loss: 0.8346 - acc: 0.7320 - val_loss: 13.8137 - val_acc: 0.0767
+Epoch 2/30
+218/218 [==============================] - ETA: 0s - loss: 0.4225 - acc: 0.8445 
+Epoch 2: val_acc did not improve from 0.07667
+218/218 [==============================] - 11s 48ms/step - loss: 0.4225 - acc: 0.8445 - val_loss: 6.7813 - val_acc: 0.0767
+Epoch 3/30
+218/218 [==============================] - ETA: 0s - loss: 0.2979 - acc: 0.8833
+Epoch 3: val_acc improved from 0.07667 to 0.07790, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet
+50_baseline\best_model.h5                                                                                                                                                       218/218 [==============================] - 11s 50ms/step - loss: 0.2979 - acc: 0.8833 - val_loss: 10.0515 - val_acc: 0.0779
+Epoch 4/30
+218/218 [==============================] - ETA: 0s - loss: 0.2278 - acc: 0.9052 
+Epoch 4: val_acc improved from 0.07790 to 0.23940, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet
+50_baseline\best_model.h5                                                                                                                                                       218/218 [==============================] - 11s 50ms/step - loss: 0.2278 - acc: 0.9052 - val_loss: 4.8373 - val_acc: 0.2394
+Epoch 5/30
+218/218 [==============================] - ETA: 0s - loss: 0.1846 - acc: 0.9204
+Epoch 5: val_acc improved from 0.23940 to 0.72227, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet
+50_baseline\best_model.h5                                                                                                                                                       218/218 [==============================] - 11s 51ms/step - loss: 0.1846 - acc: 0.9204 - val_loss: 1.3236 - val_acc: 0.7223
+Epoch 6/30
+218/218 [==============================] - ETA: 0s - loss: 0.1833 - acc: 0.9228
+Epoch 6: val_acc improved from 0.72227 to 0.86175, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet
+50_baseline\best_model.h5                                                                                                                                                       218/218 [==============================] - 11s 50ms/step - loss: 0.1833 - acc: 0.9228 - val_loss: 0.4435 - val_acc: 0.8617
+Epoch 7/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1813 - acc: 0.9250 
+Epoch 7: val_acc improved from 0.86175 to 0.86949, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resnet
+50_baseline\best_model.h5                                                                                                                                                       218/218 [==============================] - 11s 52ms/step - loss: 0.1814 - acc: 0.9251 - val_loss: 0.3586 - val_acc: 0.8695
+Epoch 8/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1394 - acc: 0.9394
+Epoch 8: val_acc did not improve from 0.86949
+218/218 [==============================] - 11s 48ms/step - loss: 0.1393 - acc: 0.9395 - val_loss: 0.4512 - val_acc: 0.8499
+Epoch 9/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1498 - acc: 0.9345 
+Epoch 9: val_acc did not improve from 0.86949
+218/218 [==============================] - 11s 49ms/step - loss: 0.1496 - acc: 0.9346 - val_loss: 0.6635 - val_acc: 0.8291
+Epoch 10/30
+218/218 [==============================] - ETA: 0s - loss: 0.1406 - acc: 0.9366 
+Epoch 10: val_acc did not improve from 0.86949
+218/218 [==============================] - 10s 48ms/step - loss: 0.1406 - acc: 0.9366 - val_loss: 0.7397 - val_acc: 0.8234
+Epoch 11/30
+218/218 [==============================] - ETA: 0s - loss: 0.1301 - acc: 0.9407 
+Epoch 11: val_acc improved from 0.86949 to 0.87031, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resne
+t50_baseline\best_model.h5                                                                                                                                                      218/218 [==============================] - 12s 53ms/step - loss: 0.1301 - acc: 0.9407 - val_loss: 0.4291 - val_acc: 0.8703
+Epoch 12/30
+218/218 [==============================] - ETA: 0s - loss: 0.1503 - acc: 0.9412
+Epoch 12: val_acc did not improve from 0.87031
+218/218 [==============================] - 11s 49ms/step - loss: 0.1503 - acc: 0.9412 - val_loss: 2.8619 - val_acc: 0.4347
+Epoch 13/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1610 - acc: 0.9338 
+Epoch 13: val_acc improved from 0.87031 to 0.89029, saving model to E:\Workspace\Medical Image Classification Model Based on SE-ResNet50V2 Attention Mechanism\checkpoints\resne
+t50_baseline\best_model.h5                                                                                                                                                      218/218 [==============================] - 11s 51ms/step - loss: 0.1611 - acc: 0.9337 - val_loss: 0.3525 - val_acc: 0.8903
+Epoch 14/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1222 - acc: 0.9461 
+Epoch 14: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.1229 - acc: 0.9460 - val_loss: 0.6263 - val_acc: 0.8128
+Epoch 15/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1161 - acc: 0.9513 
+Epoch 15: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.1159 - acc: 0.9513 - val_loss: 0.5198 - val_acc: 0.8540
+Epoch 16/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1064 - acc: 0.9532 
+Epoch 16: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 48ms/step - loss: 0.1065 - acc: 0.9532 - val_loss: 0.6045 - val_acc: 0.8385
+Epoch 17/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1011 - acc: 0.9533 
+Epoch 17: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 48ms/step - loss: 0.1022 - acc: 0.9533 - val_loss: 0.4195 - val_acc: 0.8744
+Epoch 18/30
+217/218 [============================>.] - ETA: 0s - loss: 0.1137 - acc: 0.9506 
+Epoch 18: val_acc did not improve from 0.89029
+218/218 [==============================] - 10s 48ms/step - loss: 0.1140 - acc: 0.9505 - val_loss: 0.3769 - val_acc: 0.8842
+Epoch 19/30
+218/218 [==============================] - ETA: 0s - loss: 0.0952 - acc: 0.9578
+Epoch 19: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0952 - acc: 0.9578 - val_loss: 0.3613 - val_acc: 0.8895
+Epoch 20/30
+218/218 [==============================] - ETA: 0s - loss: 0.1064 - acc: 0.9549 
+Epoch 20: val_acc did not improve from 0.89029
+218/218 [==============================] - 10s 48ms/step - loss: 0.1064 - acc: 0.9549 - val_loss: 0.6890 - val_acc: 0.8120
+Epoch 21/30
+218/218 [==============================] - ETA: 0s - loss: 0.1981 - acc: 0.9269 
+Epoch 21: val_acc did not improve from 0.89029
+218/218 [==============================] - 10s 48ms/step - loss: 0.1981 - acc: 0.9269 - val_loss: 0.3934 - val_acc: 0.8752
+Epoch 22/30
+218/218 [==============================] - ETA: 0s - loss: 0.0991 - acc: 0.9578
+Epoch 22: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 48ms/step - loss: 0.0991 - acc: 0.9578 - val_loss: 0.6937 - val_acc: 0.8295
+Epoch 23/30
+218/218 [==============================] - ETA: 0s - loss: 0.0870 - acc: 0.9625 
+Epoch 23: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0870 - acc: 0.9625 - val_loss: 0.4381 - val_acc: 0.8691
+Epoch 24/30
+218/218 [==============================] - ETA: 0s - loss: 0.0912 - acc: 0.9635
+Epoch 24: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0912 - acc: 0.9635 - val_loss: 0.6227 - val_acc: 0.8409
+Epoch 25/30
+218/218 [==============================] - ETA: 0s - loss: 0.0804 - acc: 0.9665 
+Epoch 25: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0804 - acc: 0.9665 - val_loss: 0.5005 - val_acc: 0.8548
+Epoch 26/30
+217/218 [============================>.] - ETA: 0s - loss: 0.0693 - acc: 0.9703 
+Epoch 26: val_acc did not improve from 0.89029
+218/218 [==============================] - 10s 48ms/step - loss: 0.0692 - acc: 0.9703 - val_loss: 0.4661 - val_acc: 0.8748
+Epoch 27/30
+218/218 [==============================] - ETA: 0s - loss: 0.0889 - acc: 0.9641 
+Epoch 27: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0889 - acc: 0.9641 - val_loss: 0.5889 - val_acc: 0.8377
+Epoch 28/30
+217/218 [============================>.] - ETA: 0s - loss: 0.0736 - acc: 0.9702 
+Epoch 28: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 48ms/step - loss: 0.0735 - acc: 0.9703 - val_loss: 0.4962 - val_acc: 0.8630
+Epoch 29/30
+218/218 [==============================] - ETA: 0s - loss: 0.0747 - acc: 0.9683 
+Epoch 29: val_acc did not improve from 0.89029
+218/218 [==============================] - 11s 49ms/step - loss: 0.0747 - acc: 0.9683 - val_loss: 0.5039 - val_acc: 0.8662
+Epoch 30/30
+217/218 [============================>.] - ETA: 0s - loss: 0.0762 - acc: 0.9698
+Epoch 30: val_acc did not improve from 0.89029
+218/218 [==============================] - 10s 48ms/step - loss: 0.0760 - acc: 0.9699 - val_loss: 0.7605 - val_acc: 0.8381
+✅ 训练曲线图已成功保存至: F:\复现图像生成\resnet_training_plot.png
+276/276 [==============================] - 5s 13ms/step
+
+==============================
+📋 测试集分类报告:
+              precision    recall  f1-score   support
+
+           0       0.69      0.92      0.79       811
+           1       0.46      0.55      0.50       439
+           2       0.49      0.27      0.35       445
+           3       0.94      0.54      0.68       510
+           4       0.57      0.20      0.29       704
+           5       0.37      0.68      0.48       693
+           6       0.91      0.85      0.88      2078
+           7       0.89      0.96      0.92       397
+           8       0.95      0.91      0.93       439
+           9       0.76      0.57      0.65      1343
+          10       0.58      0.82      0.68       968
+
+    accuracy                           0.69      8827
+   macro avg       0.69      0.66      0.65      8827
+weighted avg       0.72      0.69      0.68      8827
+
+✅ 混淆矩阵图已保存至: F:\复现图像生成\confusion_matrix.png
